@@ -13,7 +13,7 @@ Example uses:
 
 * Make a bunch of detailed scale 0 Maps, then copy all those Maps into a scale 4 Map to make a single overview Map without duplicating exploration.
 * Make and fill a scale 4 Map, decide where to explore in detail, and copy the scale 4 Map data into a scale 1 Map to start with a general picture of the area and explore to fill in detail.
-* Using Bibliocraft's Atlas, create one or more scale 1 Atlas of Maps, then copy the Map data to a set of scale 5 Maps to make an overview Atlas.
+* Using [Bibliocraft's Atlas](http://www.bibliocraftmod.com/wiki/atlas/), create one or more scale 1 Atlas of Maps, then copy the Map data to a set of scale 5 Maps to make an overview Atlas.
 
 ## Screenshots
 
